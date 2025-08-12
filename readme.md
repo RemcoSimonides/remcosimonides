@@ -5,19 +5,12 @@
 2. **SSH into your NAS:**
   ```sh
   ssh username@nas-ip-address
+  sudo bash
+  cd /volume1/docker/sites/remcosimonides
+  docker run --rm -v "/volume1/docker/sites/remcosimonides":/app -w /app alpine/git pull
   ```
 
-3. **Navigate to your website directory:**
-  ```sh
-  cd /path/to/website
-  ```
-
-4. **Run `git pull` to update the site:**
-  ```sh
-  git pull
-  ```
-
-5. **Verify the update** and restart any necessary services if required.
+3. **Verify the update** and restart any necessary services if required.
 
 ---
 
